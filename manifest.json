@@ -1,7 +1,7 @@
 {
   "name": "Тренажёр: Русский язык",
   "short_name": "Тренажёр",
-  "description": "Словарные слова и правила орфографии русского языка (1–11 классы)",
+  "description": "Словарные слова, правила орфографии и разборы русского языка (1–11 классы)",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -10,15 +10,14 @@
   "theme_color": "#E8DFF2",
   "icons": [
     {
-      "src": "./icon-180.png",
-      "sizes": "180x180",
+      "src": "https://img.icons8.com/fluency/96/graduation-cap.png",
+      "sizes": "96x96",
       "type": "image/png"
     },
     {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "src": "https://img.icons8.com/fluency/240/graduation-cap.png",
+      "sizes": "240x240",
+      "type": "image/png"
     }
   ]
 }
